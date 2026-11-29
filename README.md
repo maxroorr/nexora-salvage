@@ -14,7 +14,7 @@
 
 <a href="https://github.com/maxroorr/nexora-salvage/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-C6FF00?style=for-the-badge&logo=windows&logoColor=000000&labelColor=0B0D0A" alt="Download the latest release"></a>
 <a href="https://maxroorr.github.io/nexora-salvage/"><img src="https://img.shields.io/badge/Website-SALVAGE-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=C6FF00" alt="SALVAGE website"></a>
-<a href="https://nexorallc.gumroad.com/l/salvage"><img src="https://img.shields.io/badge/Gumroad-Get%20SALVAGE-0B0D0A?style=for-the-badge&logo=gumroad&logoColor=C6FF00" alt="Get SALVAGE on Gumroad"></a>
+<a href="https://nexorallc.gumroad.com/l/asalvage"><img src="https://img.shields.io/badge/Gumroad-Get%20SALVAGE-0B0D0A?style=for-the-badge&logo=gumroad&logoColor=C6FF00" alt="Get SALVAGE on Gumroad"></a>
 
 <img src="https://img.shields.io/github/v/release/maxroorr/nexora-salvage?style=flat-square&color=C6FF00&labelColor=0B0D0A&label=Version" alt="Latest version">
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C6FF00?style=flat-square&labelColor=0B0D0A&logo=windows&logoColor=C6FF00" alt="Windows 10 and 11">
